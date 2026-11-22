@@ -1,0 +1,11 @@
+# Arduino / PlatformIO build output
+build/
+.pio/
+.vscode/
+*.elf
+*.bin
+*.map
+# Fritzing backups
+*.fzz.bak
+*~
+.DS_Store
